@@ -1,4 +1,5 @@
-import 'package:expense_tracker/Utils/app_colors.dart';
+
+import 'package:expense_tracker/utils/app_colors.dart';
 import 'package:expense_tracker/view/screens/main_screen/add_expense.dart';
 import 'package:expense_tracker/view/screens/main_screen/bottom_nav_screens/expense_screen.dart';
 import 'package:expense_tracker/view/screens/main_screen/bottom_nav_screens/home_screen.dart';

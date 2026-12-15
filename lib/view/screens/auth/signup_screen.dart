@@ -1,8 +1,9 @@
 import 'package:expense_tracker/services/firebaseservices.dart';
+import 'package:expense_tracker/utils/app_colors.dart';
 import 'package:expense_tracker/view/components/custom_button.dart';
 import 'package:expense_tracker/view/components/custom_text_field.dart';
 import 'package:flutter/material.dart';
-import 'package:expense_tracker/Utils/app_colors.dart';
+
 import 'package:google_fonts/google_fonts.dart';
 
 class SignupScreen extends StatefulWidget {
