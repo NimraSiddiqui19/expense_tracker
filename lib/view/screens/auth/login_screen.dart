@@ -106,6 +106,8 @@ class _LoginScreenState extends State<LoginScreen> {
 
                         
                       ),
+                      Text('Hint: nimra123@gmail.com')
+
                     ],
                   ),
                   Column(
@@ -133,6 +135,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         isObscure: isPasswordHidden,
                         
                       ),
+                      Text('Hint: nimra123'),
 
                       Align(
                         alignment: Alignment.centerRight,
