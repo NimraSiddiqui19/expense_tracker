@@ -2,7 +2,7 @@ import 'package:expense_tracker/model/expense_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-import '../../../utils/app_colors.dart';
+import 'package:expense_tracker/utils/app_colors.dart';
 import '../custom_button.dart';
 
 class ShowCategoryGridViewSheet extends StatefulWidget {
